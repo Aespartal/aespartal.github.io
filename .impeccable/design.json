@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T16:48:16.1476514+01:00",
+  "title": "Design System: Engineering Casefile",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Casefile Paper",
+        "tonalRamp": ["#282926", "#41423f", "#5c5d59", "#777874", "#949590", "#b2b1aa", "#cfcdc6", "#f5f3ee"]
+      },
+      "paper-light": {
+        "role": "neutral",
+        "displayName": "Light Paper",
+        "tonalRamp": ["#292825", "#44423e", "#5e5d58", "#797771", "#96948c", "#b5b3aa", "#d3d0c8", "#fbfaf7"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Dense Ink",
+        "tonalRamp": ["#0f1011", "#191b1d", "#303233", "#494b4c", "#656767", "#838583", "#a6a7a5", "#d4d5d2"]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "tonalRamp": ["#1f2221", "#2d302f", "#3b3e3d", "#4b4f4e", "#626665", "#808382", "#a4a8a6", "#d3d5d4"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Graphite",
+        "tonalRamp": ["#242827", "#333735", "#434745", "#545957", "#6b706e", "#898e8c", "#aeb1af", "#d8dad8"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "tonalRamp": ["#242725", "#3a3d3b", "#515452", "#696b68", "#848682", "#a0a29d", "#bcbdb7", "#ddddda"]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "tonalRamp": ["#2c2d2b", "#484945", "#666761", "#85867e", "#a2a39b", "#bfc0b9", "#d7d6cf", "#eeede8"]
+      },
+      "oxide": {
+        "role": "primary",
+        "displayName": "Deep Oxide",
+        "tonalRamp": ["#2b0d08", "#40180f", "#562316", "#6d281c", "#883a2c", "#a35140", "#c47767", "#e5b4a9"]
+      },
+      "oxide-soft": {
+        "role": "primary",
+        "displayName": "Soft Oxide",
+        "tonalRamp": ["#32140f", "#4b2018", "#642c20", "#7f3929", "#a6533b", "#b86a55", "#d18c77", "#ebc2b5"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero identity and prominent section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Readable professional narrative and descriptive copy."
+      },
+      "label": {
+        "displayName": "Technical label",
+        "purpose": "Dates, stack labels, and compact folio metadata."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "quiet-interaction",
+        "value": "160ms ease",
+        "purpose": "Subtle color and border transitions for navigation and controls."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "intermediate-max",
+        "value": "900px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Folio Navigation",
+      "kind": "nav",
+      "refersTo": "folio-navigation",
+      "description": "Fixed paper-colored navigation with compact section links.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#experience\">Experience</a><a href=\"#projects\">Projects</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 24px; min-height: 68px; border-bottom: 1px solid var(--line); background: var(--paper); color: var(--graphite); font: 13px 'IBM Plex Sans', sans-serif; } .ds-nav a { color: inherit; text-decoration: none; transition: color 160ms ease; } .ds-nav a:hover { color: var(--oxide); } .ds-nav a:focus-visible { outline: 2px solid var(--oxide); outline-offset: 4px; }"
+    },
+    {
+      "name": "CV Print Action",
+      "kind": "button",
+      "refersTo": "cv-print-action",
+      "description": "Text-led browser-print action in the navigation.",
+      "html": "<button class=\"ds-print-action\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v12m-5-5 5 5 5-5M4 20h16\" /></svg><span>Download CV (PDF)</span></button>",
+      "css": ".ds-print-action { display: inline-flex; align-items: center; gap: 8px; padding: 9px 0; border: 0; background: transparent; color: var(--ink); cursor: pointer; font: 600 12px 'IBM Plex Sans', sans-serif; transition: color 160ms ease; } .ds-print-action svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; } .ds-print-action:hover { color: var(--oxide); } .ds-print-action:focus-visible { outline: 2px solid var(--oxide); outline-offset: 4px; }"
+    },
+    {
+      "name": "Copy Email Control",
+      "kind": "button",
+      "refersTo": "copy-email-control",
+      "description": "Square outlined control beside the email address.",
+      "html": "<button class=\"ds-copy-email\" type=\"button\" aria-label=\"Copy email\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"1\" /><path d=\"M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3\" /></svg></button>",
+      "css": ".ds-copy-email { display: grid; width: 33px; height: 33px; place-items: center; border: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--ink); cursor: pointer; transition: border-color 160ms ease, color 160ms ease; } .ds-copy-email svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; } .ds-copy-email:hover { border-color: var(--oxide); color: var(--oxide); } .ds-copy-email:focus-visible { outline: 2px solid var(--oxide); outline-offset: 4px; }"
+    },
+    {
+      "name": "Experience Impact Block",
+      "kind": "custom",
+      "refersTo": "experience-record",
+      "description": "Ruled evidence block for a professional impact area.",
+      "html": "<article class=\"ds-impact\"><h3>Legacy system modernization</h3><ul><li>Designed and built enterprise web systems.</li></ul></article>",
+      "css": ".ds-impact { padding: 24px 0 23px; border-bottom: 1px solid var(--line-soft); background: var(--paper); color: var(--graphite); } .ds-impact h3 { margin: 0 0 13px; color: var(--oxide); font: 600 16px/1.35 'IBM Plex Sans', sans-serif; } .ds-impact ul { margin: 0; padding-left: 18px; } .ds-impact li { padding-left: 4px; font: 14px/1.68 'IBM Plex Sans', sans-serif; } .ds-impact li::marker { color: var(--oxide); }"
+    },
+    {
+      "name": "Project Case Sheet",
+      "kind": "card",
+      "refersTo": "project-case-sheet",
+      "description": "Flat, individually paced case-study record for a project.",
+      "html": "<article class=\"ds-project\"><h2>Project name</h2><p class=\"ds-project-label\">Case study</p><p>Architecture, technical decisions, and stack.</p></article>",
+      "css": ".ds-project { padding: clamp(30px, 4.2vw, 54px) 0; border-bottom: 1px solid var(--ink); background: var(--paper); color: var(--ink); break-inside: avoid; page-break-inside: avoid; } .ds-project h2 { margin: 0; font: 500 clamp(30px, 4vw, 48px)/1.05 'IBM Plex Sans', sans-serif; letter-spacing: -0.045em; } .ds-project-label { color: var(--oxide); font: 500 14px 'IBM Plex Sans', sans-serif; } .ds-project:focus-within { outline: 2px solid var(--oxide); outline-offset: 4px; }"
+    },
+    {
+      "name": "Skill Domain Row",
+      "kind": "custom",
+      "refersTo": "skill-domain",
+      "description": "Technical domain heading with wrapped mono technology labels.",
+      "html": "<article class=\"ds-skill-domain\"><h3>Frontend</h3><ul><li>Angular</li><li>React</li><li>TypeScript</li></ul></article>",
+      "css": ".ds-skill-domain { display: grid; grid-template-columns: minmax(180px, 0.65fr) minmax(0, 1.7fr); gap: 30px; padding: 19px 0 21px; border-bottom: 1px solid var(--line-soft); color: var(--ink); } .ds-skill-domain h3 { margin: 0; font: 600 16px 'IBM Plex Sans', sans-serif; } .ds-skill-domain ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; } .ds-skill-domain li { border-bottom: 1px solid var(--line); color: var(--graphite); font: 10px/1.55 'IBM Plex Mono', monospace; } @media (max-width: 680px) { .ds-skill-domain { grid-template-columns: 1fr; gap: 11px; } }"
+    },
+    {
+      "name": "Education Record",
+      "kind": "custom",
+      "refersTo": "education-item",
+      "description": "Chronological education row with monospaced period and ruled separation.",
+      "html": "<li class=\"ds-education\"><span>2018 — 2020</span><div><h3>Web Application Development</h3><p>Institution</p></div></li>",
+      "css": ".ds-education { display: grid; grid-template-columns: minmax(145px, 0.53fr) minmax(0, 1.4fr); gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--line-soft); color: var(--ink); break-inside: avoid; page-break-inside: avoid; } .ds-education > span { color: var(--muted); font: 10px/1.55 'IBM Plex Mono', monospace; } .ds-education h3 { margin: 0; font: 600 14px/1.45 'IBM Plex Sans', sans-serif; } .ds-education p { margin: 4px 0 0; color: var(--muted); font: 12px 'IBM Plex Sans', sans-serif; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Engineering Casefile",
+    "overview": "The portfolio reads as a concise technical dossier: the candidate's experience is the evidence, and the interface stays quiet enough for the record to lead. Near-white paper, dense ink, measured rules, aligned dates, and restrained oxide annotations create an editorial character without relying on decorative gradients, shadows, or skill meters.\n\nIBM Plex Sans carries identity and readable prose; IBM Plex Mono marks dates, stack labels, and technical metadata. The bilingual single-page layout puts professional experience before case studies, keeps contact actions immediately available, and retains the same hierarchy in the browser's A4 print view.",
+    "keyCharacteristics": [
+      "Paper-and-ink contrast with a restrained oxide accent.",
+      "Editorial rules and document-like records instead of equal-weight dashboard cards.",
+      "Clear distinction between human-readable narrative and monospaced technical labels.",
+      "Responsive navigation and section layouts; print styles remove interactive controls."
+    ],
+    "rules": [],
+    "dos": [
+      "Do keep paper, ink, graphite, and oxide roles tied to the existing CSS custom properties.",
+      "Do use IBM Plex Mono for dates, stack labels, and compact technical metadata.",
+      "Do preserve the dossier's rules, aligned dates, and restrained section hierarchy.",
+      "Do keep all sections readable in both Spanish and English, including print output."
+    ],
+    "donts": [
+      "Don't add gradients, drop shadows, skill-level bars, or rounded dashboard-card styling.",
+      "Don't invent project links, client names, outcomes, or skill ratings.",
+      "Don't disclose employer names other than Nunsys in portfolio content.",
+      "Don't let navigation or copy controls appear in the printed CV."
+    ]
+  }
+}
